@@ -1,6 +1,9 @@
 ---
-title: "CALENDAR"
-date: 2026-03-31
+layout: prose
+title: Calendar
+menu:
+  main:
+    weight: 1
 ---
 
 Last Friday every month, adjusted for public holidays, 20:00 and onwards at [Side Track](https://maps.app.goo.gl/1VEDhXFY8zsP3Zmn7).

@@ -1,38 +1,40 @@
 baseURL = 'https://stockholm-leather-social.se/'
 languageCode = 'en-us'
 title = 'SLS'
-theme = "shibui"
+theme = "gallery"
 defaultContentLanguage = "en"
-
-[menu]
-  [[menu.main]]
-    name = "HOME"
-    url = "/"
-    weight = 1
-  [[menu.main]]
-    name = "CALENDAR"
-    url = "/calendar/"
-    weight = 2
-  [[menu.main]]
-    name = "ABOUT"
-    url = "/about/"
-    weight = 3
-  [[menu.main]]
-    name = "FAQ"
-    url = "/faq/"
-    weight = 3
-  [[menu.main]]
-    name = "REGNBÅGSPRISET"
-    url = "/regnbagspriset/"
-    weight = 4
+disableKinds = ["taxonomy"]
+enableRobotsTXT = true
+timeZone = "Europe/Stockholm"
+timeout = "120s"
+copyright = "Fighting Stockholm homonormativity since 2023."
 
 [params]
+  defaultTheme = "dark"
   description = "Stockholm Leather Social"
-  showreadingtime = false
-
-  [params.social]
-    instagram = "stockholm.leather.social"
-
+  title = "Stockholm leather Social"
   [params.author]
-    name = "Stockholm Leather Social"
     email = "stockholm.leather.social@gmail.com"
+    name = "Stockholm Leather Social"
+  [params.socialIcons]
+    facebook = "https://www.facebook.com/stockholm.leather.social"
+    instagram = "https://www.instagram.com/stockholm.leather.social"
+    email = "mailto:stockholm.leather.social@gmail.com"
+
+  [params.gallery]
+    #boxSpacing = 10
+    #targetRowHeight = 288
+    #targetRowHeightTolerance = 0.25
+
+[outputs]
+  home = ["HTML", "RSS"]
+  page = ["HTML"]
+  section = ["HTML"]
+
+[imaging]
+  quality = 75
+  resampleFilter = "CatmullRom"
+  [imaging.exif]
+    disableDate = false
+    disableLatLong = true
+    includeFields = "ImageDescription|Orientation"

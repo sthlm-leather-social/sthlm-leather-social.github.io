@@ -1,6 +1,9 @@
 ---
-title: "FAQ"
-date: 2026-03-31
+layout: prose
+title: FAQ
+menu:
+  main:
+    weight: 3
 ---
 
 # WHAT IS LEATHER?
