@@ -7,7 +7,7 @@ disableKinds = ["taxonomy"]
 enableRobotsTXT = true
 timeZone = "Europe/Stockholm"
 timeout = "120s"
-copyright = "Fighting Stockholm homonormativity since '23."
+copyright = "Refusing assimilation since 2023."
 
 [params]
   defaultTheme = "dark"
